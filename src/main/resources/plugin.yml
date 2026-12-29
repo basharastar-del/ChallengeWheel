@@ -1,0 +1,15 @@
+name: ChallengeWheel
+version: 1.0.0
+main: com.example.challengewheel.ChallengeWheelPlugin
+api-version: '1.21'
+commands:
+  wheelsetup:
+    description: بناء الجزيرة السحابية مع العجلة والبركة والأشجار وقاعة الباركور
+  wheeltest:
+    description: تدوير العجلة وبدء تحدي عشوائي
+  parkourdone:
+    description: إنهاء تحدي الباركور والرجوع لمكانك السابق
+  mlgdone:
+    description: إنهاء تحدي MLG والرجوع لمكانك السابق
+  oredone:
+    description: إنهاء تحدي تجميع الأور والرجوع لمكانك السابق
